@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T00:20:05.127193+00:00",
+  "last_updated": "2026-12-29T14:26:34.155435+00:00",
   "campaign_active": true,
   "stats": {
     "offers_scraped": 3,
@@ -19,7 +19,7 @@
   ],
   "offers": [
     {
-      "id": "78c78116-d7c2-481a-b802-3ba5f38f8928",
+      "id": "bacb6203-c5b5-40a3-93c8-2ca8ec8dcc80",
       "title": "Le Service Civique, pour acquérir de l'expérience et préparer son avenir",
       "company": "Entreprise",
       "location": "",
@@ -28,10 +28,10 @@
       "source_url": "https://www.1jeune1solution.gouv.fr/service-civique",
       "required_skills": [],
       "posted_at": "2026-12-29T00:00:00",
-      "scraped_at": "2026-12-29T00:18:50.951627"
+      "scraped_at": "2026-12-29T14:25:14.801561"
     },
     {
-      "id": "2ee4ff6d-c40d-4e14-81df-b8ad5ea03e86",
+      "id": "def1be55-093d-4b1e-8350-157539ba90cf",
       "title": "Besoin d‘informations sur les métiers ?",
       "company": "Entreprise",
       "location": "",
@@ -40,10 +40,10 @@
       "source_url": "https://www.1jeune1solution.gouv.fr/decouvrir-les-metiers",
       "required_skills": [],
       "posted_at": "2026-12-29T00:00:00",
-      "scraped_at": "2026-12-29T00:18:50.950573"
+      "scraped_at": "2026-12-29T14:25:14.800184"
     },
     {
-      "id": "475f6f9e-f8c5-4673-b276-9b1d870147da",
+      "id": "c6989a7f-6e80-458d-b70b-e3f71c8e7754",
       "title": "Et si vous contactiez directement les entreprises ?",
       "company": "Entreprise",
       "location": "",
@@ -52,12 +52,12 @@
       "source_url": "https://labonneboite.francetravail.fr/",
       "required_skills": [],
       "posted_at": "2026-12-29T00:00:00",
-      "scraped_at": "2026-12-29T00:18:50.949115"
+      "scraped_at": "2026-12-29T14:25:14.798346"
     }
   ],
   "applications": [
     {
-      "id": "4e4f630e-5c8f-4f8b-bef8-e29f64a7c621",
+      "id": "ef050868-f12d-4244-ae18-f8e36b6dea9a",
       "title": "Le Service Civique, pour acquérir de l'expérience et préparer son avenir",
       "company": "Entreprise",
       "contact_name": "Nicole Cain",
@@ -66,7 +66,7 @@
       "applied_at": null
     },
     {
-      "id": "ad81f329-a238-460e-9053-b93fa18773bc",
+      "id": "3f54af96-c5bb-49a4-b12c-631161cbb6a2",
       "title": "Besoin d‘informations sur les métiers ?",
       "company": "Entreprise",
       "contact_name": "Boube Drive",
@@ -75,11 +75,11 @@
       "applied_at": null
     },
     {
-      "id": "dc3e9e0a-5400-4c3d-a042-35d8215c213d",
+      "id": "11f85871-824f-4e3a-9f7b-26f3f06e4765",
       "title": "Et si vous contactiez directement les entreprises ?",
       "company": "Entreprise",
-      "contact_name": "Angélique DESHAIS",
-      "contact_email": "angelique.deshais@entreprise.com",
+      "contact_name": "Vincent Monroux",
+      "contact_email": "vincent.monroux@entreprise.com",
       "status": "error",
       "applied_at": null
     }
@@ -88,32 +88,32 @@
     {
       "event_type": "error",
       "message": "Email failed: SMTP authentication failed: (535, b'5.7.8 Authentication failed')",
-      "created_at": "2026-12-29T00:20:00.106199"
+      "created_at": "2026-12-29T14:26:29.131383"
     },
     {
       "event_type": "cv_gen",
-      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_78c78116.pdf",
-      "created_at": "2026-12-29T00:20:00.106194"
+      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_bacb6203.pdf",
+      "created_at": "2026-12-29T14:26:29.131377"
     },
     {
       "event_type": "error",
       "message": "Email failed: SMTP authentication failed: (535, b'5.7.8 Authentication failed')",
-      "created_at": "2026-12-29T00:19:43.164174"
+      "created_at": "2026-12-29T14:26:13.562920"
     },
     {
       "event_type": "cv_gen",
-      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_2ee4ff6d.pdf",
-      "created_at": "2026-12-29T00:19:43.164169"
+      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_def1be55.pdf",
+      "created_at": "2026-12-29T14:26:13.562914"
     },
     {
       "event_type": "error",
       "message": "Email failed: SMTP authentication failed: (535, b'5.7.8 Authentication failed')",
-      "created_at": "2026-12-29T00:19:25.985510"
+      "created_at": "2026-12-29T14:25:59.329523"
     },
     {
       "event_type": "cv_gen",
-      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_475f6f9e.pdf",
-      "created_at": "2026-12-29T00:19:25.985504"
+      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_c6989a7f.pdf",
+      "created_at": "2026-12-29T14:25:59.329517"
     }
   ]
 }
