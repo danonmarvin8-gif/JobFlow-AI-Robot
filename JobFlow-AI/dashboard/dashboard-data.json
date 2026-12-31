@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-31T01:15:57.735873+00:00",
+  "last_updated": "2026-12-31T13:48:33.975465+00:00",
   "campaign_active": true,
   "stats": {
-    "offers_scraped": 3,
+    "offers_scraped": 0,
     "emails_sent": 0,
     "emails_opened": 0,
     "replies": 0,
     "pending": 0,
-    "errors": 3,
+    "errors": 0,
     "cv_generated": 0
   },
   "pipeline": [
@@ -17,103 +17,7 @@
     0,
     0
   ],
-  "offers": [
-    {
-      "id": "2dc4dc1a-42bf-49fc-83e3-ba7ff8b33b83",
-      "title": "Le Service Civique, pour acquérir de l'expérience et préparer son avenir",
-      "company": "Entreprise",
-      "location": "",
-      "offer_type": "alternance",
-      "source_platform": "1jeune1solution",
-      "source_url": "https://www.1jeune1solution.gouv.fr/service-civique",
-      "required_skills": [],
-      "posted_at": "2026-12-31T00:00:00",
-      "scraped_at": "2026-12-31T01:14:35.694656"
-    },
-    {
-      "id": "6f38af1a-eaa9-48df-873b-0d631b2f9873",
-      "title": "Besoin d‘informations sur les métiers ?",
-      "company": "Entreprise",
-      "location": "",
-      "offer_type": "alternance",
-      "source_platform": "1jeune1solution",
-      "source_url": "https://www.1jeune1solution.gouv.fr/decouvrir-les-metiers",
-      "required_skills": [],
-      "posted_at": "2026-12-31T00:00:00",
-      "scraped_at": "2026-12-31T01:14:35.693437"
-    },
-    {
-      "id": "8725ab07-33db-41cd-a340-c3000e64bc3a",
-      "title": "Et si vous contactiez directement les entreprises ?",
-      "company": "Entreprise",
-      "location": "",
-      "offer_type": "alternance",
-      "source_platform": "1jeune1solution",
-      "source_url": "https://labonneboite.francetravail.fr/",
-      "required_skills": [],
-      "posted_at": "2026-12-31T00:00:00",
-      "scraped_at": "2026-12-31T01:14:35.691637"
-    }
-  ],
-  "applications": [
-    {
-      "id": "2ade9338-b323-49b1-80a7-cf06a99b9890",
-      "title": "Le Service Civique, pour acquérir de l'expérience et préparer son avenir",
-      "company": "Entreprise",
-      "contact_name": "Nicole Cain",
-      "contact_email": "nicole.cain@entreprise.com",
-      "status": "error",
-      "applied_at": null
-    },
-    {
-      "id": "e3763c2c-a266-4281-b54d-8171e748536e",
-      "title": "Besoin d‘informations sur les métiers ?",
-      "company": "Entreprise",
-      "contact_name": "Nicole Cain",
-      "contact_email": "nicole.cain@entreprise.com",
-      "status": "error",
-      "applied_at": null
-    },
-    {
-      "id": "4b7cc062-5b7e-46e7-98de-e9b4daaef05b",
-      "title": "Et si vous contactiez directement les entreprises ?",
-      "company": "Entreprise",
-      "contact_name": "Boube Drive",
-      "contact_email": "boube.drive@entreprise.com",
-      "status": "error",
-      "applied_at": null
-    }
-  ],
-  "activity": [
-    {
-      "event_type": "error",
-      "message": "Email failed: SMTP authentication failed: (535, b'5.7.8 Authentication failed')",
-      "created_at": "2026-12-31T01:15:52.710921"
-    },
-    {
-      "event_type": "cv_gen",
-      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_2dc4dc1a.pdf",
-      "created_at": "2026-12-31T01:15:52.710916"
-    },
-    {
-      "event_type": "error",
-      "message": "Email failed: SMTP authentication failed: (535, b'5.7.8 Authentication failed')",
-      "created_at": "2026-12-31T01:15:36.176079"
-    },
-    {
-      "event_type": "cv_gen",
-      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_6f38af1a.pdf",
-      "created_at": "2026-12-31T01:15:36.176074"
-    },
-    {
-      "event_type": "error",
-      "message": "Email failed: SMTP authentication failed: (535, b'5.7.8 Authentication failed')",
-      "created_at": "2026-12-31T01:15:20.194478"
-    },
-    {
-      "event_type": "cv_gen",
-      "message": "CV generated: /home/runner/work/JobFlow-AI-Robot/JobFlow-AI-Robot/JobFlow-AI/storage/generated_cvs/CV_Marvin_Entreprise_8725ab07.pdf",
-      "created_at": "2026-12-31T01:15:20.194472"
-    }
-  ]
+  "offers": [],
+  "applications": [],
+  "activity": []
 }
